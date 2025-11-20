@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>主要な生成AI比較 (Gemini, Copilot, ChatGPT)</title>
+    <!-- Tailwind CSS CDNを読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Interフォントと日本語フォントの設定 -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Sans+JP:wght@100..900&display=swap');
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+            background-color: #f3f4f6; /* 薄いグレーの背景 */
+        }
+        .slide-container {
+            /* スライド全体を中央に配置 */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+        .slide {
+            /* 1枚のスライドのスタイル */
+            background-color: white;
+            padding: 2.5rem 1.5rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            width: 100%;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease-in-out;
+        }
+        .slide-header {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1f2937; /* 濃いグレー */
+            border-bottom: 4px solid #3b82f6; /* 青いアンダーライン */
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="slide-container">
+    
+    <!-- スライド 1 -->
+    <section class="slide">
+        <h1 class="text-3xl font-extrabold text-gray-900 mb-6 slide-header">
+            スライド 1: 主要な生成AI比較（Gemini, Copilot, ChatGPT）
+        </h1>
+
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-4">
+            🎯 目的：3大AIの特徴を理解し、適切に使い分ける
+        </h2>
+
+        <p class="text-gray-700 mb-6 leading-relaxed">
+            主要な生成AIは、それぞれ異なる<strong class="font-bold">開発元</strong>、<strong class="font-bold">基盤モデル</strong>、そして<strong class="font-bold">得意な連携サービス</strong>を持っています。これらを比較することで、利用目的に合ったAIを選択できるようになります。
+        </p>
+
+        <h3 class="text-xl font-bold text-gray-800 mb-3 border-l-4 border-yellow-500 pl-3">比較の3つの視点</h3>
+        <ul class="list-disc ml-6 space-y-1 text-gray-700 mb-6">
+            <li><span class="font-medium">開発元と基盤モデル:</span> 誰が作り、どのエンジン（モデル）で動いているか？</li>
+            <li><span class="font-medium">得意分野と連携:</span> どんなタスクが得意で、どのサービスと連携できるか？</li>
+            <li><span class="font-medium">使い分けのヒント:</span> どのような時にどれを選ぶべきか？</li>
+        </ul>
+
+        <div class="overflow-x-auto shadow-md rounded-lg">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-blue-50">
+                    <tr>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">AI名称</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">開発元</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">基盤モデル</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">主な連携サービス</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-semibold text-blue-700">Gemini</td>
+                        <td class="px-6 py-4 whitespace-nowrap">Google</td>
+                        <td class="px-6 py-4 whitespace-nowrap">Gemini (Pro/Ultra)</td>
+                        <td class="px-6 py-4 whitespace-nowrap">Google Workspace, Google検索</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-semibold text-green-700">Copilot</td>
+                        <td class="px-6 py-4 whitespace-nowrap">Microsoft/OpenAI</td>
+                        <td class="px-6 py-4 whitespace-nowrap">GPT-4 / GPT-4o など</td>
+                        <td class="px-6 py-4 whitespace-nowrap">Microsoft 365, Windows, GitHub</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-semibold text-purple-700">ChatGPT</td>
+                        <td class="px-6 py-4 whitespace-nowrap">OpenAI</td>
+                        <td class="px-6 py-4 whitespace-nowrap">GPT-4o / GPT-4 / GPT-3.5</td>
+                        <td class="px-6 py-4 whitespace-nowrap">外部ツール連携 (GPTs)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- スライド 2 -->
+    <section class="slide">
+        <h1 class="text-3xl font-extrabold text-gray-900 mb-6 slide-header">
+            スライド 2: 開発元と基盤モデルの違い
+        </h1>
+
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-4">
+            🧠 どの「頭脳」で動いているか？
+        </h2>
+        <p class="text-gray-700 mb-6 leading-relaxed">
+            3つのAIは、異なる企業によって開発された独自の「基盤モデル」を頭脳として使用しています。
+        </p>
+
+        <!-- Gemini Section -->
+        <h3 class="text-xl font-bold text-blue-700 mb-2 mt-4 border-b pb-1">1. Gemini (Google)</h3>
+        <ul class="ml-6 space-y-2 text-gray-700 list-none">
+            <li><strong class="font-semibold text-blue-600">• モデル:</strong> **Gemini** シリーズ (Pro, Ultra, Nano)</li>
+            <li><strong class="font-semibold text-blue-600">• 特徴:</strong> **マルチモーダル**対応に特化して開発されました。テキストだけでなく、画像、音声、動画などの情報を統合的に理解し、処理することが可能です。</li>
+            <li><strong class="font-semibold text-blue-600">• 強み:</strong> Google検索との連携が深く、<strong class="text-red-500">リアルタイムの情報</strong>に基づいた回答やデータ分析に強い。</li>
+        </ul>
+
+        <!-- Copilot Section -->
+        <h3 class="text-xl font-bold text-green-700 mb-2 mt-4 border-b pb-1">2. Copilot (Microsoft)</h3>
+        <ul class="ml-6 space-y-2 text-gray-700 list-none">
+            <li><strong class="font-semibold text-green-600">• モデル:</strong> **GPT** シリーズ (GPT-4/GPT-4o)</li>
+            <li><strong class="font-semibold text-green-600">• 特徴:</strong> MicrosoftがOpenAIの技術（GPT）を自社製品に組み込んだサービス。</li>
+            <li><strong class="font-semibold text-green-600">• 強み:</strong> **Microsoft 365**（Word, Excel, PowerPoint）や**Windows OS**に深く統合されており、「業務効率化」に焦点を当てています。</li>
+        </ul>
+
+        <!-- ChatGPT Section -->
+        <h3 class="text-xl font-bold text-purple-700 mb-2 mt-4 border-b pb-1">3. ChatGPT (OpenAI)</h3>
+        <ul class="ml-6 space-y-2 text-gray-700 list-none">
+            <li><strong class="font-semibold text-purple-600">• モデル:</strong> **GPT** シリーズ (GPT-4o, GPT-4, GPT-3.5)</li>
+            <li><strong class="font-semibold text-purple-600">• 特徴:</strong> 生成AIブームの火付け役。純粋な<strong class="text-yellow-600">対話性能、論理的な文章構成能力、創造性</strong>が非常に高い。</li>
+            <li><strong class="font-semibold text-purple-600">• 強み:</strong> 外部の様々な機能やデータと連携するためのカスタマイズ機能（GPTs）が充実。</li>
+        </ul>
+    </section>
+
+    <!-- スライド 3 -->
+    <section class="slide">
+        <h1 class="text-3xl font-extrabold text-gray-900 mb-6 slide-header">
+            スライド 3: 得意分野と活用シーン
+        </h1>
+
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-4">
+            ✨ 各AIが最も力を発揮するタスク
+        </h2>
+        <p class="text-gray-700 mb-6 leading-relaxed">
+            各AIは、その設計と連携サービスに基づき、最適な活用シーンが異なります。
+        </p>
+
+        <div class="overflow-x-auto shadow-md rounded-lg">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-blue-50">
+                    <tr>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">AI名称</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">得意分野</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">具体的な活用シーン</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-semibold text-blue-700">Gemini</td>
+                        <td class="px-6 py-4 font-bold text-red-500">リアルタイム情報分析、マルチモーダル処理</td>
+                        <td class="px-6 py-4">
+                            <ul class="list-disc ml-4 space-y-1">
+                                <li>**最新ニュース**やトレンドに基づいたレポート作成。</li>
+                                <li>**Google Mapsやフライト情報**などの動的データ検索。</li>
+                                <li>グラフや画像をアップロードし、そのデータ傾向を分析・説明。</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-semibold text-green-700">Copilot</td>
+                        <td class="px-6 py-4 font-bold text-yellow-600">業務効率化、Microsoft製品連携</td>
+                        <td class="px-6 py-4">
+                            <ul class="list-disc ml-4 space-y-1">
+                                <li>**Outlook**から特定のメールを探し、その内容を要約して返信文を作成。</li>
+                                <li>**PowerPoint**で箇条書きから瞬時にスライドのドラフトを生成。</li>
+                                <li>**GitHub Copilot**によるプログラミングコードの自動補完・生成。</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-semibold text-purple-700">ChatGPT</td>
+                        <td class="px-6 py-4 font-bold text-purple-600">汎用的な対話、創造性、知識ベースの回答</td>
+                        <td class="px-6 py-4">
+                            <ul class="list-disc ml-4 space-y-1">
+                                <li>小説のプロット、キャッチコピーなど**ゼロからのアイデア生成**。</li>
+                                <li>複雑な理論や概念を分かりやすく**教育的に説明**。</li>
+                                <li>特定の専門知識を持つ**カスタムAI（GPTs）**を作成して利用。</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- スライド 4 -->
+    <section class="slide">
+        <h1 class="text-3xl font-extrabold text-gray-900 mb-6 slide-header">
+            スライド 4: まとめと適切な使い分け
+        </h1>
+
+        <h2 class="text-2xl font-semibold text-indigo-600 mb-4">
+            🔄 最大の違いは「連携できる環境」
+        </h2>
+        <p class="text-gray-700 mb-6 leading-relaxed">
+            Gemini、Copilot、ChatGPTは、技術的に高性能なAIモデルを基盤としていますが、その最大の違いは、<strong class="font-bold text-red-600">どのエコシステムに統合されているか</strong>です。
+        </p>
+
+        <div class="space-y-4 mb-8">
+            <div class="flex items-start p-4 bg-blue-50 border-l-4 border-blue-500 rounded-lg">
+                <span class="font-bold text-blue-700 w-1/4">Gemini</span>
+                <span class="w-1/2 text-gray-700">**Googleのデータとサービス**</span>
+                <span class="w-1/4 font-extrabold text-blue-900">「検索・データ分析のプロ」</span>
+            </div>
+            <div class="flex items-start p-4 bg-green-50 border-l-4 border-green-500 rounded-lg">
+                <span class="font-bold text-green-700 w-1/4">Copilot</span>
+                <span class="w-1/2 text-gray-700">**Microsoftの業務環境**</span>
+                <span class="w-1/4 font-extrabold text-green-900">「あなたの最高の仕事のアシスタント」</span>
+            </div>
+            <div class="flex items-start p-4 bg-purple-50 border-l-4 border-purple-500 rounded-lg">
+                <span class="font-bold text-purple-700 w-1/4">ChatGPT</span>
+                <span class="w-1/2 text-gray-700">**OpenAIのオープンなプラットフォーム**</span>
+                <span class="w-1/4 font-extrabold text-purple-900">「最も賢い対話相手」</span>
+            </div>
+        </div>
+        
+        <h3 class="text-xl font-bold text-gray-800 mb-3 border-l-4 border-yellow-500 pl-3">💡 適切な使い分けのヒント</h3>
+        <ol class="list-decimal ml-6 space-y-3 text-gray-700">
+            <li><strong class="font-semibold text-green-600">業務のタスクを高速化したいとき:</strong>
+                → **Copilot** (特にMicrosoft 365を利用している場合)</li>
+            <li><strong class="font-semibold text-blue-600">最新のウェブ情報や、グラフ・画像を含めた複雑なデータを分析したいとき:</strong>
+                → **Gemini**</li>
+            <li><strong class="font-semibold text-purple-600">汎用的な質問、複雑な文章の校正、クリエイティブなアイデア出しをしたいとき:</strong>
+                → **ChatGPT**</li>
+        </ol>
+    </section>
+
+</div>
+
+</body>
+</html>
